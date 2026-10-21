@@ -1,6 +1,6 @@
 <div align="center">
 
-# ✨ Lee Dong-hwi · 이동휘
+# Lee Dong-hwi · 이동휘
 
 **Software Developer**
 
@@ -14,7 +14,7 @@
 
 ---
 
-## 🛠 Tech Stack
+## Tech Stack
 
 <p>
   <img src="https://img.shields.io/badge/Java-007396?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java" />
@@ -50,16 +50,16 @@
 
 ---
 
-## 🚀 Featured Projects
+## Featured Projects
 
 | Project | What I built | Links |
 | --- | --- | --- |
-| **📚 LibMate** | 도서 대여·스터디룸 예약·멤버십을 통합한 도서관 관리 시스템<br />인증, 검색, 결제, 비동기 알림과 운영 인프라 구현<br />`Spring Boot · Redis · Elasticsearch · RabbitMQ · AWS` | [Code](https://github.com/mans14team/library_management) |
-| **📍 Refill Spot** | 내 주변 무한리필 음식점을 찾는 위치 기반 웹 서비스<br />웹 애플리케이션부터 데이터 수집·검증 자동화까지 구현<br />`Next.js · TypeScript · Supabase · Python · PostGIS` | [Web](https://refill-spot.vercel.app)<br />[App Code](https://github.com/Refill-Spot/Refill-spot)<br />[Data Code](https://github.com/webstrdy00/refill-spot-crawler) |
-| **🎬 CineEntry** | 검색부터 감상 기록·컬렉션·통계까지 연결하는 영화 기록 서비스<br />모바일 클라이언트와 API 서버 설계 및 개발<br />`React Native · Expo · FastAPI · PostgreSQL` | [Web](https://app.cineentry.com)<br />[Code](https://github.com/webstrdy00/CineEntry) |
+| **LibMate** | 도서 대여·스터디룸 예약·멤버십을 통합한 도서관 관리 시스템<br />인증, 검색, 결제, 비동기 알림과 운영 인프라 구현<br />`Spring Boot · Redis · Elasticsearch · RabbitMQ · AWS` | [Code](https://github.com/mans14team/library_management) |
+| **Refill Spot** | 내 주변 무한리필 음식점을 찾는 위치 기반 웹 서비스<br />웹 애플리케이션부터 데이터 수집·검증 자동화까지 구현<br />`Next.js · TypeScript · Supabase · Python · PostGIS` | [Web](https://refill-spot.vercel.app)<br />[App Code](https://github.com/Refill-Spot/Refill-spot)<br />[Data Code](https://github.com/webstrdy00/refill-spot-crawler) |
+| **CineEntry** | 검색부터 감상 기록·컬렉션·통계까지 연결하는 영화 기록 서비스<br />모바일 클라이언트와 API 서버 설계 및 개발<br />`React Native · Expo · FastAPI · PostgreSQL` | [Web](https://app.cineentry.com)<br />[Code](https://github.com/webstrdy00/CineEntry) |
 
 <details>
-<summary>🎮 More projects</summary>
+<summary>More projects</summary>
 
 **Game Center** — 숫자 야구와 테트리스, 사용자별 기록과 리더보드를 제공하는 웹 게임 서비스입니다.
 
@@ -71,7 +71,7 @@
 
 ---
 
-## 📊 GitHub Stats
+## GitHub Stats
 
 <p align="center">
   <img src="https://github-readme-stats.vercel.app/api?username=webstrdy00&show_icons=true&theme=tokyonight&hide_border=true&card_width=420" alt="Dong-hwi's GitHub stats" width="49%" />
@@ -79,7 +79,7 @@
 </p>
 
 <details>
-<summary>🔥 Coding streak</summary>
+<summary>Coding streak</summary>
 
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=webstrdy00&theme=tokyonight&hide_border=true" alt="GitHub contribution streak" width="70%" />
@@ -89,22 +89,22 @@
 
 ---
 
-## 📚 Education & Activities
+## Education & Activities
 
-- 🎓 한세대학교 컴퓨터공학 전공
-- 🧑‍🏫 대학 코딩 기초 동아리 멘토
-- 💼 정보처리기사 취득
+- **학력** · 한세대학교 컴퓨터공학 전공
+- **활동** · 대학 코딩 기초 동아리 멘토
+- **자격** · 정보처리기사
 
-## ✨ Beyond Code
+## Beyond Code
 
-- 🎬 영화 감상과 기록을 좋아합니다.
-- 📖 기업 기술 블로그에서 문제를 해결한 과정을 읽고 정리합니다.
-- 🎮 게임을 즐기고, 직접 작은 게임과 서비스를 만듭니다.
+- **영화** · 영화 감상과 기록을 좋아합니다.
+- **읽기** · 기업 기술 블로그에서 문제를 해결한 과정을 읽고 정리합니다.
+- **게임** · 게임을 즐기고, 직접 작은 게임과 서비스를 만듭니다.
 
 ---
 
 <p align="center">
   <img src="https://komarev.com/ghpvc/?username=webstrdy00&style=flat-square&color=7aa2f7" alt="Profile views" />
   <br /><br />
-  <em>Thanks for stopping by! 👋</em>
+  <em>Thanks for stopping by.</em>
 </p>
