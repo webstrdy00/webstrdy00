@@ -52,11 +52,32 @@
 
 ## Featured Projects
 
-| Project | What I built | Links |
-| --- | --- | --- |
-| **LibMate** | 도서 대여·스터디룸 예약·멤버십을 통합한 도서관 관리 시스템<br />인증, 검색, 결제, 비동기 알림과 운영 인프라 구현<br />`Spring Boot · Redis · Elasticsearch · RabbitMQ · AWS` | [Code](https://github.com/mans14team/library_management) |
-| **Refill Spot** | 내 주변 무한리필 음식점을 찾는 위치 기반 웹 서비스<br />웹 애플리케이션부터 데이터 수집·검증 자동화까지 구현<br />`Next.js · TypeScript · Supabase · Python · PostGIS` | [Web](https://refill-spot.vercel.app)<br />[App Code](https://github.com/Refill-Spot/Refill-spot)<br />[Data Code](https://github.com/webstrdy00/refill-spot-crawler) |
-| **CineEntry** | 검색부터 감상 기록·컬렉션·통계까지 연결하는 영화 기록 서비스<br />모바일 클라이언트와 API 서버 설계 및 개발<br />`React Native · Expo · FastAPI · PostgreSQL` | [Web](https://app.cineentry.com)<br />[Code](https://github.com/webstrdy00/CineEntry) |
+### LibMate
+
+도서 대여·스터디룸 예약·멤버십을 통합한 도서관 관리 시스템입니다.  
+인증, 검색, 결제, 비동기 알림과 운영 인프라를 구현했습니다.
+
+`Spring Boot` `Redis` `Elasticsearch` `RabbitMQ` `AWS`
+
+[Code](https://github.com/mans14team/library_management)
+
+### Refill Spot
+
+내 주변 무한리필 음식점을 찾는 위치 기반 웹 서비스입니다.  
+웹 애플리케이션부터 데이터 수집·검증 자동화까지 구현했습니다.
+
+`Next.js` `TypeScript` `Supabase` `Python` `PostGIS`
+
+[Web](https://refill-spot.vercel.app) · [App Code](https://github.com/Refill-Spot/Refill-spot) · [Data Code](https://github.com/webstrdy00/refill-spot-crawler)
+
+### CineEntry
+
+검색부터 감상 기록·컬렉션·통계까지 연결하는 영화 기록 서비스입니다.  
+모바일 클라이언트와 API 서버를 설계하고 개발했습니다.
+
+`React Native` `Expo` `FastAPI` `PostgreSQL`
+
+[Web](https://app.cineentry.com) · [Code](https://github.com/webstrdy00/CineEntry)
 
 <details>
 <summary>More projects</summary>
