@@ -101,9 +101,9 @@
       <td valign="top"><strong>Refill Spot</strong></td>
       <td valign="top">
         내 주변 무한리필 음식점을 찾는 위치 기반 웹 서비스<br />
-        웹 애플리케이션과 데이터 수집·검증 자동화 구현
+        웹 애플리케이션 구현
         <br /><br />
-        <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>Python</code> <code>PostGIS</code>
+        <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostGIS</code>
       </td>
       <td valign="top">
         <a href="https://refill-spot.vercel.app">Web</a><br />
