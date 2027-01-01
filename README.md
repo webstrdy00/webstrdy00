@@ -107,8 +107,7 @@
       </td>
       <td valign="top">
         <a href="https://refill-spot.vercel.app">Web</a><br />
-        <a href="https://github.com/Refill-Spot/Refill-spot">App Code</a><br />
-        <a href="https://github.com/webstrdy00/refill-spot-crawler">Data Code</a>
+        <a href="https://github.com/Refill-Spot/Refill-spot">App Code</a>
       </td>
     </tr>
     <tr>
