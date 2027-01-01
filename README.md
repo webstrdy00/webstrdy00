@@ -31,7 +31,7 @@
         <img src="https://img.shields.io/badge/Spring%20Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white" alt="Spring Boot" height="28" />
         <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python" height="28" />
         <img src="https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white" alt="FastAPI" height="28" />
-        <img src="https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white" alt="RabbitMQ" height="28" />
+        <img src="https://img.shields.io/badge/Fastify-000000?style=for-the-badge&logo=fastify&logoColor=white" alt="Fastify" height="28" />
       </td>
     </tr>
     <tr>
@@ -48,21 +48,23 @@
       <td valign="middle">
         <img src="https://img.shields.io/badge/React%20Native-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React Native" height="28" />
         <img src="https://img.shields.io/badge/Expo-000020?style=for-the-badge&logo=expo&logoColor=white" alt="Expo" height="28" />
+        <img src="https://img.shields.io/badge/Kotlin-7F52FF?style=for-the-badge&logo=kotlin&logoColor=white" alt="Kotlin" height="28" />
+        <img src="https://img.shields.io/badge/Jetpack%20Compose-4285F4?style=for-the-badge&logo=jetpackcompose&logoColor=white" alt="Jetpack Compose" height="28" />
       </td>
     </tr>
     <tr>
-      <td valign="middle"><strong>Data &amp; Search</strong></td>
+      <td valign="middle"><strong>Database</strong></td>
       <td valign="middle">
         <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white" alt="PostgreSQL" height="28" />
+        <img src="https://img.shields.io/badge/Oracle-C74634?style=for-the-badge&logoColor=white" alt="Oracle" height="28" />
         <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL" height="28" />
         <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" height="28" />
-        <img src="https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white" alt="Elasticsearch" height="28" />
+        <img src="https://img.shields.io/badge/Supabase-3FCF8E?style=for-the-badge&logo=supabase&logoColor=white" alt="Supabase" height="28" />
       </td>
     </tr>
     <tr>
       <td valign="middle"><strong>Infrastructure</strong></td>
       <td valign="middle">
-        <img src="https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logoColor=white" alt="AWS" height="28" />
         <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" height="28" />
         <img src="https://img.shields.io/badge/GitHub%20Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white" alt="GitHub Actions" height="28" />
       </td>
@@ -84,15 +86,15 @@
   </thead>
   <tbody>
     <tr>
-      <td valign="top"><strong>LibMate</strong></td>
+      <td valign="top"><strong>한능검 5분</strong></td>
       <td valign="top">
-        도서 대여·스터디룸 예약·멤버십 통합 관리<br />
-        인증, 검색, 결제, 비동기 알림과 운영 인프라 구현
+        한국사능력검정시험 문제를 매일 5개 풀고 틀린 문제를 복습하는 토스 미니앱<br />
+        미니앱 화면과 API 서버 개발, 자동 배포와 운영
         <br /><br />
-        <code>Spring Boot</code> <code>Redis</code> <code>Elasticsearch</code> <code>RabbitMQ</code> <code>AWS</code>
+        <code>TypeScript</code> <code>Fastify</code> <code>PostgreSQL</code> <code>React</code> <code>Docker</code>
       </td>
       <td valign="top">
-        <a href="https://github.com/mans14team/library_management">Code</a>
+        <a href="https://github.com/webstrdy00/hanguksa-5min">Code</a>
       </td>
     </tr>
     <tr>
@@ -120,6 +122,18 @@
       <td valign="top">
         <a href="https://app.cineentry.com">Web</a><br />
         <a href="https://github.com/webstrdy00/CineEntry">Code</a>
+      </td>
+    </tr>
+    <tr>
+      <td valign="top"><strong>LinkFileBox</strong></td>
+      <td valign="top">
+        링크를 모으고 메모와 이미지 속 글자로 다시 찾는 Android 앱<br />
+        공유 메뉴 저장, 자동 분류와 오프라인 저장 구현
+        <br /><br />
+        <code>Kotlin</code> <code>Jetpack Compose</code> <code>Supabase</code> <code>TypeScript</code>
+      </td>
+      <td valign="top">
+        <a href="https://github.com/webstrdy00/link-vault">Code</a>
       </td>
     </tr>
   </tbody>
