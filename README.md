@@ -101,13 +101,13 @@
       <td valign="top"><strong>Refill Spot</strong></td>
       <td valign="top">
         내 주변 무한리필 음식점을 찾는 위치 기반 웹 서비스<br />
-        웹 애플리케이션 구현
+        지도 검색과 매장 상세, 즐겨찾기·리뷰 구현
         <br /><br />
         <code>Next.js</code> <code>TypeScript</code> <code>Supabase</code> <code>PostGIS</code>
       </td>
       <td valign="top">
         <a href="https://refill-spot.vercel.app">Web</a><br />
-        <a href="https://github.com/Refill-Spot/Refill-spot">App Code</a>
+        <a href="https://github.com/Refill-Spot/Refill-spot">Code</a>
       </td>
     </tr>
     <tr>
@@ -144,7 +144,7 @@
 
 `React · TypeScript · FastAPI · Docker`
 
-[Play](https://baseball-game-webstrdy00.vercel.app) · [Frontend](https://github.com/webstrdy00/baseball_game_frontend) · [Backend](https://github.com/webstrdy00/baseball_game_backend)
+[Frontend](https://github.com/webstrdy00/baseball_game_frontend) · [Backend](https://github.com/webstrdy00/baseball_game_backend)
 
 </details>
 
