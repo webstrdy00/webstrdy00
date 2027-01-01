@@ -120,7 +120,6 @@
         <code>React Native</code> <code>Expo</code> <code>FastAPI</code> <code>PostgreSQL</code>
       </td>
       <td valign="top">
-        <a href="https://app.cineentry.com">Web</a><br />
         <a href="https://github.com/webstrdy00/CineEntry">Code</a>
       </td>
     </tr>
